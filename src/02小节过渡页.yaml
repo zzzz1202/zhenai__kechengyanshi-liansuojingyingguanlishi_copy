@@ -1,0 +1,16 @@
+#小节过渡页写作说明
+#1、标题为小节名字
+#2、图片使用小节模板制作，素材用storyset，均在研发说明中。
+
+$schema: Slideshow
+
+幻灯片:
+  标题: 店长思维的第一步
+  脚标: true  # 可以显示脚标  #可省略
+  背景颜色: 白 # 默认为灰色背景可以将其设置为白色背景  #可省略
+  
+  内容:
+    
+   
+    - 图片: https://static.cleword.cn/uploads/162cc699/BL9_DJq60Eg-0ZflqCTLS.webp.png
+    - 跳转: 03主课堂
